@@ -1,6 +1,8 @@
 # 概要
 - このリポジトリではAIによるレビュー補助として[PR-Agent](https://github.com/Codium-ai/pr-agent)を利用している。
 - PR-Agent自体の説明は[公式のドキュメント](https://pr-agent-docs.codium.ai/)が充実しているため、ここではこのリポジトリ独自で設定している部分などについてメモを残しておく。
+- AIレビューの設定は以下のファイルで行っている。
+  [.github/workflow/ai-review.yaml](https://github.com/nico-smiles/nicogame-roulette/blob/main/.github/workflow/ai-review.yaml)
 
 # 動作条件
 - 「AIレビュー対象」というラベルが付いているプルリクエストでのみ動作するようにしている。
